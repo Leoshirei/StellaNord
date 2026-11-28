@@ -6,3 +6,6 @@ def home(request):
 
 def register_site(request):
     return render(request, "../templates/register_site.html")
+
+def login_site(request):
+    return render(request, "../templates/login_site.html")
