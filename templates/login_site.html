@@ -6,5 +6,13 @@
 </head>
     <body>
         <h1>Hello in login site</h1>
+        <form action = "" method = "POST">
+            {% csrf_token %}
+            <label for = "username">Username: </label>
+            <input type = "text" id = "username" name = "username" ><br><br>
+            <label for = "password">Password: </label>
+            <input type = "password" id = "password" name = "password"><br><br>
+            <input type = "submit" value = "Log In">
+        </form>
     </body>
 </html>
